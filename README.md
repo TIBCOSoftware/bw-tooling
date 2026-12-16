@@ -4,4 +4,5 @@ This repository provides a collection of tools designed to simplify deployment a
 
 - openshift-s2i - Integration with OpenShift Source To Image tooling
 - prometheus-integration- Integration with Prometheus
-- reset group variable - Tool to reset group variables at an application level 
+- reset group variable - Tool to reset group variables at an application level
+- Sample - Sample
